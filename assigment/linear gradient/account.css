@@ -1,0 +1,64 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-size: cover;
+    background-color: black;
+    background-position: center;
+    background-attachment: fixed;
+}
+.main{
+    background: linear-gradient(to right,green 30%,yellow 25% );
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+span{
+    display: block;
+    text-indent: 24px;
+    padding: 5px;
+}
+#span1{
+    font-size: 30px;
+    font-weight: bold;
+}
+#spanbtn{
+    color: blue;
+    border-radius: 50px;
+    padding: 10px;
+
+}
+.myMAIN{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+.myMAIN .myH1{
+    display: grid;
+    margin-bottom: 20px;
+}
+.myMAIN label{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 5px;
+    text-align: center;
+    color: brown;  
+}
+input {
+    display: flex;
+    justify-content: space-between;
+    
+    justify-items: center;
+    border-radius: 25px;
+    padding: 15px;
+    margin-top: 10px;
+    color: green;
+}
+.myMAIN p a{
+    text-decoration: none;
+    font-size: 20px;
+    font-style: v;
+}

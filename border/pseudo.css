@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main{
+    width: 100%;
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    background-color: fuchsia;
+}
+.picture{
+    width: 20%;
+}
+.picture img{
+    width: 50%;
+}
+li{
+    width: 2%h;
+    padding: 6px;
+    display: inline;
+}
+input{
+    font-size: 20px;
+    font-weight: 400;
+    background-color: transparenth;
+}
+li:hover{
+    background-color: black;  
+}
+a:link{
+    background-color: red;
+}
+li:active{
+    background-color: blueviolet;
+}
+li:visited{
+    background-color: hsl(0, 100%, 50%);
+}
+.main-content{
+    width: 100%;
+    border: 1px solid;
+    overflow-y: hidden;
+}
+
+.box1{
+    width: 30%;
+    border: 1px solid;
+    padding: 5px 10px 60px;
+    float: left;
+
+}
+.box2{
+    width: 30%;
+    float: right;
+    border: 1px solid;
+    padding: 5px 10px 60px;
+    background-color: pink;
+    content: inheriti;
+    margin: auto;
+}

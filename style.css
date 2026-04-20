@@ -1,0 +1,45 @@
+/* .box{
+    border-style: solid;
+    width: 15em;
+    font-size: 20px;
+    
+}
+.box2{ */
+    /* border-style: dotted;
+    text-align: center;
+    padding: 25px;
+    width: 5em;
+    margin-bottom: 30px;
+    margin-inline-start: 4em; */
+    /* font-size: small; */
+/* 
+    
+}
+.box1{ */
+    /* border-style: double;
+    text-align: center;
+    width: 12em;
+    margin-bottom: 25px;
+    margin-inline-start:30px;
+} */
+div{
+    border-style: solid;
+    border-width: 25px;
+    padding: 20px;
+    margin:25px
+}
+.box1{
+    border-style: dashed;
+    background-color: tomato;
+    border-radius: 20px 100px;
+}
+.box2{
+    border-style:dotted;
+    background-color: pink;
+    border-radius: 50%;
+}
+#myPARA{
+    background-color: aqua;
+    color: hsl(23, 50%, 41%);
+    
+}

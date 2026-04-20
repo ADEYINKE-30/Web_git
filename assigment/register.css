@@ -1,0 +1,49 @@
+body{
+    background-image: url("../image/mountain.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover; 
+}
+.main{
+    border-style: hidden;
+    background-color: hsl(180, 100%, 97%);
+    width: 50%;
+    margin-inline-start: 50px;
+     font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+    
+}
+input #login {
+    display: inline;
+    height: 24px;
+    padding: 5px;
+}
+#password-eye{
+    position: relativ;
+}
+#eye{
+    position: absolute;
+    top: px;
+    left: 210px;
+
+}
+.myBook{
+    color: pink;
+    font-size: 50px;
+    font-weight: bolder;
+}
+.main2{
+    border-style: solid;
+    background-color: hsl(180, 100%, 97%);
+    width: 50%;
+    margin-inline-start: 25px;
+    
+    
+}
+p{
+     font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+  text-transform: uppercase;
+}

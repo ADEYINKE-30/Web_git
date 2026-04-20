@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main{
+    border: 2px solid blueviolet;
+    display: flexn;
+}
+.navbar{
+    width: 50%;
+    background-color: hsl(143, 77%, 36%);
+}
+ul{
+    list-style-type: none;
+}
+li{
+    display: block;
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+}
+li:hover{
+   background-color: red;
+}
+#liactive{
+    background-color: black;
+}
+.dropdown{
+    position: relative;
+}
+.p{
+    display: none;
+    position: absolute;
+    display: blockn;
+    background-color: brown;
+    min-width: 130pxk;
+    padding: 20pxj;
+    gap: 20pxm;
+    margin-right: 30px 40px;
+}
+.dropdown:hover .p{
+    display: block;
+}
+p:hover{
+     background-color: pink;
+}
+p{
+    gap: 20pxk;
+    margin: 25px 25pxn;
+    padding: 20px 30px;
+}

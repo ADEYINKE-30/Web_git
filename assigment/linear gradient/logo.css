@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.fonts{
+    border: 2px solid hsl(0, 100%, 50%);
+    width: 50%;
+    min-height: 100vh;
+    padding: 0px 50px 30px;
+    background-image: url();
+}
+.fonts i{
+    font-size: 100px;
+    color: blueviolegt;
+    position: fixedn;
+}
+.house-fonts{
+    position: fixedn;
+    display: flow-rooty;
+    float: noneh;
+    width: 500px;
+    color: pink;
+    display: flex;
+    justify-content: right;
+    background: red;
+
+}
+.house-fonts p{
+    font-size: 20px;
+    font-weight: 400;
+    width: 50%;
+    font-style: italic;
+    font-family: Verdana, sans-serif;
+}

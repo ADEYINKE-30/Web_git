@@ -1,0 +1,5 @@
+.grad1{
+    height: 100px;
+    background: linear-gradient(to right,red 17%,orange 17% 35%,yellow 35% 51%,green 51% 68%, blue 68% 84%,indigo 84%  );
+    
+}

@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* .container h1{
+    color:hsl(240, 100%, 45%);
+    text-align: center;
+    position: inherit;
+    
+} */
+/* .container input{
+    
+    margin: auto;
+    margin-top: 25px;
+    width: 50%;
+    padding: 10px;
+    border: 0;
+    border-bottom: 3px solid hsl(120, 79%, 56%);
+    position: relative;
+    justify-content: center;
+
+}
+.input-password i{
+
+    position: absolute;
+    top: -5px;
+    right: 3px;
+
+} */
+ body{
+    background: linear-gradient(to right,blue 25%,lightblue );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+ }
+ .big{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+    
+ }
+ .small{
+    width: 3%;
+    background: green;
+    border-radius: 300px;
+    height: 7px;
+ }
+h1{
+    font-size: 24px;
+    text-align: center;
+    color: green;
+    padding: 10px 0px 10px
+}
+ .container {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    background: hsl(0, 10%, 100%);
+    width: 50%;
+    padding: 10px 40px;
+ }
+ .container input{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid hsl(120, 100%, 25%);
+    position: relative;
+ }
+    
+.input-box i{
+    position: absolute;
+    right: 210px;
+    top:320px;
+}
+    
+.input-box #checkbox{
+    width: 8px;
+    
+}
+.fola{
+    display: flex;
+    align-items: start;
+    padding: 10px 0px;
+    gap:10px;
+}
+p{
+    font-size: 6px;
+    color: green;
+}
+.btnclass input{
+    width: 200px;
+    border: none;
+    display: flex;
+    align-content: center;
+    margin-left: 20px;
+    background: linear-gradient( to right,blue,lightblue);
+    
+    
+}
+label{
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+label a{
+    text-decoration: none;
+    color: hsl(120, 100%, 25%);
+}

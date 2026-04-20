@@ -1,0 +1,50 @@
+
+.reg{
+    text-indent: 15px;
+    color: aqua;
+}
+.myDiv1{
+    border-style:hidden ;
+    border-bottom-style: solid;
+    border-bottom-color: aqua;
+}
+.myDiv2{
+    border-style:hidden ;
+    border-bottom-style: solid;
+    border-bottom-color: aqua;
+}
+.myDiv3{
+    border-style:hidden ;
+    border-bottom-style: solid;
+    border-bottom-color: aqua;
+    padding: 15px;
+}
+.myDiv4{
+    border-style:hidden ;
+    border-bottom-style: solid;
+    border-bottom-color: aqua;
+}
+.myDiv5{
+    border-style:hidden ;
+    border-bottom-style: solid;
+    border-bottom-color: aqua;
+}
+.myBox{
+    border-style: solid;
+    width: 5%;
+    height: 25px;
+    color: aqua;
+}
+
+#myDiv{
+    border-style: solid;
+    padding: 25px;
+    text-align: center;
+    width: 50%;
+    margin-left: 50px;
+    background-color: aqua;
+}
+#sign{
+    color: aqua;
+    text-decoration: none;
+}

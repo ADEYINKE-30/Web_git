@@ -1,0 +1,401 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.dropdown p{
+    display: block;
+    background-color: rgb(24, 104, 173);
+    padding: 10px;
+}
+.dropdown-content{
+    display: none;
+    color: burlywood;  
+}
+.dropdown p:hover{
+    background-color: tomato;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+.logo {
+    width: 10%;
+    display: flex;
+    justify-content: center;
+}
+.music{
+    width: 50%;
+}
+.fonts{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.bar{
+    color: white;
+   visibility: hidden;
+}
+.search{
+    background-color: black;
+    visibility: hidden;
+}
+@media screen and (max-width:640px){
+    .search{
+        visibility: visible;
+    }
+}
+@media screen and (max-width:640px) {
+    .bar{
+        visibility: visible;
+    }
+}
+.display{
+    max-width: 100%;
+}
+.display img{
+    width: 100%!important;
+}
+.main-content{
+    display: flex;
+    background: hsl(0, 76%, 50%);
+    justify-content: space-between;
+    align-items: center;
+   
+ } 
+.navbar{
+    width: 100%b;
+    background-color: aquab;
+    display: flex;
+}
+.navbar a{
+    display: flex;
+    text-decoration: none;
+    padding: 5px;
+}
+@media screen and (max-width:640px) {
+    .navbar{
+        visibility: hiddenn;
+    }
+}
+li{
+    width: 100%; 
+    color: white;
+    position: absoluten;
+    display: inline;
+    padding: 10px;
+    background-color: black;
+    font-size: 14px;
+}
+.brand{
+    display: flex;
+    justify-content: center;
+}
+.love-music{
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    font-style: italic;
+    /* padding: 20px; */
+    margin-top: 10px; 
+    margin-bottom: 10px;
+}
+.para{
+    margin: 10px;
+}
+.image-holder{
+    display: flex;
+    margin-top: 60px;
+}
+.first-name label{
+    display: flex;
+    justify-content: center;
+    background-color: aquam;
+}
+
+.first-name img{
+    width: 50%;
+    margin-left: 50px;
+}
+.second-name label{
+    display: flex;
+    justify-content: center;
+    background-color: brownp;
+}
+.second-name img{
+    width: 50%;
+    margin-left: 50px;
+}
+.third-name label{
+    display: flex;
+    justify-content: center;
+    background-color: bluep;
+}
+.third-name img{
+    width: 50%;
+    margin-left: 50px;
+}
+.main-tour{
+    background-color: #090707;
+    margin-top: 60px;
+    padding: 10px;
+}
+.tour{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    color: white;
+    padding: 40px;
+}
+
+.tickets{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    font-style: italic;
+    color: hwb(204 54% 44%);
+    font-size: 10px;
+}
+.months{
+    background-color: white;
+    margin: 24pxb;
+    padding: 0px 16px;
+
+}
+.september{
+    margin: 12pxn;
+    border-bottom: 1px solid;
+    padding: 5px 0px;
+    /* background-color: red; */
+    /* margin-top: 30px; */
+}
+.september span{
+    background-color: red;
+    margin: 10px;
+}
+.october{
+    margin: 12pxn;
+    border-bottom: 1px solid;
+    padding: 5px 0px;
+}
+.october span{
+    background-color: red;
+    margin: 10px;
+}
+.november{
+    margin: 11pxm;
+    border-bottom: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 0px;
+}
+.three{
+    background-color: black;
+    color: white;
+    width: 2%;
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+
+}
+.country{
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+
+
+}
+.new-york{
+    background-color: white;
+}
+.new-york h1{
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+.new-york p{
+    margin-top: 10px;
+    margin-left: 10px;
+
+}
+.new-york input::placeholder{
+    color: white;
+}
+.new-york input{
+    background-color: black;
+    width: 100%;
+    padding: 10px;
+    margin-left: 10px;
+
+}
+.new-york img{
+    width: 100%;
+}
+.buy-tickets{
+    width: 50%;
+    padding: 1px;
+    margin: 10px;
+    margin-left: 1px;
+}
+.paris{
+    background-color: white;
+}
+
+.paris img{
+    width: 100%;
+}
+.paris h1{
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+.paris p{
+    margin-top: 10px;
+    margin-left: 10px;
+
+}
+.paris input::placeholder{
+    color: white;
+}
+.paris input{
+    background-color: #090707;
+    width: 50%;
+    padding: 10px;
+    margin-left: 10px;
+    margin: 10px;
+}
+.san-fransico{
+    background-color: hsl(0, 0%, 100%);
+}
+.san-fransico img{
+    width: 100%;
+}
+.san-fransico h1{
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+.san-fransico p{
+    margin-top: 10px;
+    margin-left: 10px;
+
+}
+.san-fransico input::placeholder{
+    color: white;
+}
+.san-fransico input{
+    background-color: black;
+    width: 50%;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 10px;
+}
+.contact-pone{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    margin-top: 60px;
+
+}
+.contact-ptwo{
+    display: flex;
+    justify-content: center;
+    font-size: 10px;
+    font-style: italic;
+    margin-top: 10px;
+
+}
+.fonts-chicago{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 250px;
+    margin: 10px;
+}
+.fonts-chicago p{
+    margin-left: 10pxm;
+}
+.three-input{
+    width: 100%;
+    margin-left: 300pxj;
+    display: flex;
+    flex-direction: column;
+
+}
+.send{
+    width: 20%;
+    padding: 3px;
+    margin-left: auto;
+    display: flexn;
+    justify-content: endh;
+}
+.three-fonts{
+    display: flex;
+    flex-direction: column;
+}
+.chicago {
+    display: flex;
+}
+
+.phone{
+    display: flex;
+}
+.email{
+    display: flex;
+}
+.name-email{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.name{
+    width: 100%;
+    padding: 5px;
+}
+
+.emaill{
+    width: 100%;
+    padding: 5px;
+
+}
+.message{
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+}
+/* .input-send{
+    display: flex;
+    justify-content: end;
+    margin-top: 5px;
+} */
+/* .send{
+    margin-left: 30pxn;
+    display: flexm;
+    justify-content: endc;
+    width: 30%;
+    padding: 5px;
+    background-color: #090707;
+} */
+.send::placeholder{
+    color: white;
+}
+.mapp{
+    margin-top: 60px;
+    width: 100%;
+}
+.five-fonts{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.powered{
+    display: flex;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: 400;
+    margin-top: 20px;
+}
